@@ -1,0 +1,43 @@
+{
+  "name": "support-ticket-ai-benchmark",
+  "version": "1.0.0",
+  "description": "Standalone AI course project comparing deterministic rules, TF-IDF softmax regression, and a neural network for support ticket triage.",
+  "type": "module",
+  "private": false,
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "train": "node src/train.js",
+    "generate": "node src/train.js --generate-only",
+    "benchmark": "node src/benchmark.js",
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test --test-reporter=spec",
+    "check": "node src/check.js",
+    "verify": "node src/verify.js",
+    "cli": "node src/cli.js",
+    "course": "node -e \"console.log('Open docs/AI_CRASH_COURSE_HANDS_ON_LAB_2.md')\""
+  },
+  "keywords": [
+    "artificial-intelligence",
+    "machine-learning",
+    "neural-network",
+    "tf-idf",
+    "logistic-regression",
+    "support-ticket",
+    "nodejs",
+    "javascript",
+    "education"
+  ],
+  "author": "Sergio Figueras",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sergiofigueras/support-ticket-ai-benchmark.git"
+  },
+  "homepage": "https://github.com/sergiofigueras/support-ticket-ai-benchmark#readme",
+  "bugs": {
+    "url": "https://github.com/sergiofigueras/support-ticket-ai-benchmark/issues"
+  }
+}

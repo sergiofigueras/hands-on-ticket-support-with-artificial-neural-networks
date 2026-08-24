@@ -1,0 +1,8 @@
+{
+  "id": "example-technical-001",
+  "title": "Every user is blocked by an outage",
+  "description": "Our production team cannot use the service at all.",
+  "customerTier": "business",
+  "product": "api",
+  "previousTickets": 3
+}

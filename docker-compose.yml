@@ -1,0 +1,9 @@
+services:
+  ticket-triage:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      PORT: 3000
+      ARTIFACTS_DIR: /app/artifacts
+    restart: unless-stopped

@@ -1,0 +1,8 @@
+{
+  "id": "example-billing-001",
+  "title": "The same payment appears two times",
+  "description": "I can see a pair of matching debits for one subscription renewal.",
+  "customerTier": "pro",
+  "product": "billing",
+  "previousTickets": 1
+}

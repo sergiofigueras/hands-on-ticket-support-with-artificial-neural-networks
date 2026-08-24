@@ -1,0 +1,8 @@
+{
+  "id": "example-security-001",
+  "title": "Someone else is using my profile",
+  "description": "I found activity and settings changes that I never performed.",
+  "customerTier": "business",
+  "product": "security",
+  "previousTickets": 0
+}

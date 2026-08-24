@@ -1,0 +1,8 @@
+{
+  "id": "example-access-001",
+  "title": "Recovery message never showed up",
+  "description": "I checked spam and still cannot find the account recovery email.",
+  "customerTier": "pro",
+  "product": "workspace",
+  "previousTickets": 1
+}

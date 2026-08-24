@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "modelVersion": "support-triage-20260824T070320576Z",
+  "trainedAt": "2026-08-24T07:03:46.174Z",
+  "seed": 42,
+  "featureCount": 1800,
+  "splitCounts": {
+    "train": 630,
+    "validation": 168,
+    "test": 252
+  },
+  "labels": {
+    "categories": [
+      "billing",
+      "account_access",
+      "technical_issue",
+      "security",
+      "feature_request",
+      "cancellation",
+      "general_question"
+    ],
+    "priorities": [
+      "low",
+      "medium",
+      "high",
+      "critical"
+    ]
+  },
+  "trainingMs": 25596.522846,
+  "overfitExperimentRows": 56,
+  "datasetNotice": "Synthetic educational data only. Do not use these models for real customer-impacting decisions."
+}

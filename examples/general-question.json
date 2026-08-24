@@ -1,0 +1,8 @@
+{
+  "id": "example-question-001",
+  "title": "Where are the setup instructions?",
+  "description": "I am looking for a step-by-step guide to configure the connection.",
+  "customerTier": "free",
+  "product": "integrations",
+  "previousTickets": 0
+}

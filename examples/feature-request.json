@@ -1,0 +1,8 @@
+{
+  "id": "example-feature-001",
+  "title": "Please consider this enhancement",
+  "description": "Saving reusable filters would remove repetitive work for our team.",
+  "customerTier": "pro",
+  "product": "dashboard",
+  "previousTickets": 0
+}

@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Compare deterministic rules, classical machine learning, and a neural network on the same support-ticket triage problem.">
+  <title>Support Ticket AI Benchmark</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="eyebrow">AI Crash Course · Hands-on Lab 2</div>
+    <h1>From Rules to Neural Networks</h1>
+    <p>Run the same support ticket through three different intelligence paradigms and compare their predictions, latency, and explanations.</p>
+  </header>
+
+  <main>
+    <section class="panel input-panel">
+      <div class="section-heading">
+        <div>
+          <span class="step">01</span>
+          <h2>Describe a support ticket</h2>
+        </div>
+        <button id="load-example" class="secondary" type="button">Load an unseen example</button>
+      </div>
+
+      <form id="ticket-form">
+        <label>
+          Title
+          <input id="title" name="title" required value="The same payment appears two times">
+        </label>
+
+        <label>
+          Description
+          <textarea id="description" name="description" rows="5" required>I can see a pair of matching debits for one subscription renewal.</textarea>
+        </label>
+
+        <div class="form-grid">
+          <label>
+            Customer tier
+            <select id="customerTier" name="customerTier">
+              <option value="free">Free</option>
+              <option value="pro" selected>Pro</option>
+              <option value="business">Business</option>
+            </select>
+          </label>
+
+          <label>
+            Product
+            <select id="product" name="product">
+              <option value="dashboard">Dashboard</option>
+              <option value="api">API</option>
+              <option value="mobile">Mobile</option>
+              <option value="integrations">Integrations</option>
+              <option value="workspace">Workspace</option>
+              <option value="billing" selected>Billing</option>
+              <option value="security">Security</option>
+            </select>
+          </label>
+
+          <label>
+            Previous tickets
+            <input id="previousTickets" name="previousTickets" type="number" min="0" value="1">
+          </label>
+        </div>
+
+        <button class="primary" type="submit">Compare all three engines</button>
+        <p id="status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="panel" aria-labelledby="results-title">
+      <div class="section-heading">
+        <div>
+          <span class="step">02</span>
+          <h2 id="results-title">Prediction comparison</h2>
+        </div>
+        <span id="agreement" class="badge neutral">Waiting for a ticket</span>
+      </div>
+      <div id="results" class="result-grid"></div>
+    </section>
+
+    <section class="panel" aria-labelledby="benchmark-title">
+      <div class="section-heading">
+        <div>
+          <span class="step">03</span>
+          <h2 id="benchmark-title">Held-out benchmark</h2>
+        </div>
+        <span class="badge">Unseen test phrasing</span>
+      </div>
+      <p class="muted">The test templates deliberately use expressions that were not used by the training templates. This makes generalization visible instead of merely measuring memorization.</p>
+      <div id="metrics" class="metrics-grid"></div>
+    </section>
+
+    <section class="panel" aria-labelledby="curves-title">
+      <div class="section-heading">
+        <div>
+          <span class="step">04</span>
+          <h2 id="curves-title">Training and validation loss</h2>
+        </div>
+      </div>
+      <div class="chart-grid">
+        <figure>
+          <figcaption>Classical ML · category loss</figcaption>
+          <canvas id="ml-chart" width="720" height="360"></canvas>
+        </figure>
+        <figure>
+          <figcaption>Regularized neural network · category loss</figcaption>
+          <canvas id="neural-chart" width="720" height="360"></canvas>
+        </figure>
+        <figure>
+          <figcaption>Intentional overfitting experiment · tiny training set</figcaption>
+          <canvas id="overfit-chart" width="720" height="360"></canvas>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Synthetic educational data only. The project uses no external AI API and can run completely offline after cloning.
+  </footer>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

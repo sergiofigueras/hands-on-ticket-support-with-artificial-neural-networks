@@ -1,0 +1,8 @@
+{
+  "id": "example-cancel-001",
+  "title": "Do not bill us again",
+  "description": "Please ensure the current term is the last paid period.",
+  "customerTier": "business",
+  "product": "billing",
+  "previousTickets": 1
+}
